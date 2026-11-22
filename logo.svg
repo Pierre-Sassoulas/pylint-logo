@@ -1,42 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-
 <svg
    version="1.1"
-   id="svg795"
    width="864.44135"
    height="879.92694"
    viewBox="0 -42 864.44135 879.92694"
-   sodipodi:docname="logo.svg"
-   inkscape:export-filename="v13.svg"
-   inkscape:export-xdpi="96"
-   inkscape:export-ydpi="96"
-   inkscape:version="1.2.2 (732a01da63, 2022-12-09)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
-  <defs
-     id="defs799" />
-  <sodipodi:namedview
-     id="namedview797"
-     pagecolor="#ffffff"
-     bordercolor="#666666"
-     borderopacity="1.0"
-     inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     showgrid="false"
-     inkscape:zoom="0.7054212"
-     inkscape:cx="798.81353"
-     inkscape:cy="409.68431"
-     inkscape:window-width="1920"
-     inkscape:window-height="1017"
-     inkscape:window-x="-8"
-     inkscape:window-y="-8"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="snakes" />
+   xmlns="http://www.w3.org/2000/svg">
   <g
      inkscape:groupmode="layer"
      inkscape:label="Snakes"
@@ -92,22 +61,22 @@
        id="star-yellow-bottom-left"
        fill="#ecbf35"
        stroke="#ecbf35"
-       d="M64.2,687.9 L77.5,717.7 L109.9,721.1 L85.7,742.9 L92.4,774.8 L64.2,758.5 L36.0,774.8 L42.7,742.9 L18.5,721.1 L50.9,717.7 Z" />
+       d="M64.2 687.9l13.3 29.8l32.4 3.4l-24.2 21.8l6.7 31.9l-28.2-16.3l-28.2 16.3l6.7-31.9l-24.2-21.8l32.4-3.4z" />
     <path
        id="star-yellow-top-left"
        fill="#ecbf35"
        stroke="#ecbf35"
-       d="M49.0,102.8 L62.1,132.3 L94.2,135.7 L70.2,157.3 L76.9,188.8 L49.0,172.7 L21.0,188.8 L27.7,157.3 L3.8,135.7 L35.8,132.3 Z" />
+       d="M49 102.8l13.1 29.5l32.1 3.4l-24 21.6l6.7 31.5l-27.9-16.1l-28 16.1l6.7-31.5l-23.9-21.6l32-3.4z" />
     <path
        id="star-blue-right"
        fill="#486a85"
        stroke="#486a85"
-       d="M790.0,573.7 L802.3,601.2 L832.2,604.4 L809.8,624.6 L816.1,654.0 L790.0,639.0 L763.9,654.0 L770.1,624.6 L747.8,604.4 L777.7,601.2 Z" />
+       d="M790 573.7l12.3 27.5l29.9 3.2l-22.4 20.2l6.3 29.4l-26.1-15l-26.1 15l6.2-29.4l-22.3-20.2l29.9-3.2z" />
     <path
        id="star-blue-top-right"
        fill="#486a85"
        stroke="#486a85"
-       d="M785.3,106.6 L800.3,140.2 L836.8,144.0 L809.5,168.6 L817.1,204.6 L785.3,186.2 L753.5,204.6 L761.1,168.6 L733.8,144.0 L770.3,140.2 Z" />
+       d="M785.3 106.6l15 33.6l36.5 3.8l-27.3 24.6l7.6 36l-31.8-18.4l-31.8 18.4l7.6-36l-27.3-24.6l36.5-3.8z" />
     <path
        id="sparkle"
        fill="#ecbf35"
